@@ -1,0 +1,11 @@
+customerID,tenure,MonthlyCharges,TotalCharges,Contract,InternetService,SupportCalls,churn_probability,predicted_churn
+CUST-0967,23,104.9,2399.58,Month-to-month,DSL,0,0.6697,1
+CUST-1212,33,107.25,3497.6,Month-to-month,Fiber optic,3,0.7783,1
+CUST-1550,20,74.33,1424.93,Month-to-month,No,1,0.6786,1
+CUST-1547,61,37.29,2267.3,Month-to-month,Fiber optic,1,0.1903,0
+CUST-1302,50,67.16,3321.49,Two year,Fiber optic,2,0.1415,0
+CUST-1285,4,29.36,144.09,Month-to-month,Fiber optic,3,0.6374,1
+CUST-0788,39,105.64,4092.84,Month-to-month,No,1,0.6089,1
+CUST-0546,31,44.09,1412.84,Month-to-month,No,1,0.4411,0
+CUST-1134,44,70.42,3060.08,Month-to-month,DSL,1,0.4919,0
+CUST-0081,32,111.27,3497.58,Month-to-month,Fiber optic,0,0.5801,1

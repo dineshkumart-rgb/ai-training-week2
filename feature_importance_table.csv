@@ -1,0 +1,14 @@
+Feature,Importance
+flavanoids,0.40807302585314953
+color_intensity,0.4001890722995693
+proline,0.11098511652726709
+od280/od315_of_diluted_wines,0.020986276579701413
+alcalinity_of_ash,0.02086547645286899
+ash,0.02016328534128175
+malic_acid,0.018737746946161968
+magnesium,0.0
+alcohol,0.0
+proanthocyanins,0.0
+nonflavanoid_phenols,0.0
+total_phenols,0.0
+hue,0.0
